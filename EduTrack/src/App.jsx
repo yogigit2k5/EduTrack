@@ -1,6 +1,6 @@
 import { useState } from "react";
 import TopBar from "./TopBar";
-import Main from "./Main";
+import Content from "./Content";
 
 export default function App() {
   const [showForm, setShowForm] = useState(false);
@@ -32,7 +32,7 @@ export default function App() {
         .scale-in { animation: scaleIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) both; }
       `}</style>
       <TopBar onNewAssignment={() => setShowForm(true)} />
-      <Main showForm={showForm} setShowForm={setShowForm} />
+      <Content showForm={showForm} setShowForm={setShowForm} />
     </div>
   );
 }
